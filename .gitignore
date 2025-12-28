@@ -1,0 +1,100 @@
+# Python
+backend/.venv/
+backend/venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/*.egg-info/
+backend/dist/
+backend/build/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+*.egg
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
+
+# Node.js / npm / pnpm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+dist/
+build/
+
+# Vite
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+*.sublime-project
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Rust / Cargo
+src-tauri/target/
+Cargo.lock
+**/*.rs.bk
+
+# Tauri
+src-tauri/tauri.conf.json.bak
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE specific files
+.editorconfig.local
+.prettierignore.local
+
+# Generated files
+**/generated/
+**/*.generated.ts
+**/*.generated.py
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# WebStorm
+.idea_modules/
+
+# Misc
+.env.example.local
+*.bak
+.DS_Store
